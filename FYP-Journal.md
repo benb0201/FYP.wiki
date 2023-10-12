@@ -1,5 +1,3 @@
-Welcome to the fyp wiki!
-
 ## WEEK 1 & 2 (25/09/2023)
 These weeks were spent finding a project and supervisor. I applied for the first Spring boot project option that I saw, but the project had been assigned to a student already. The project idea was a Weather forecast spring boot application, containerized in docker. I took inspiration from this and proposed a project idea very similar to this to another lecturer.
 Joe Duffin is the demonstrator who is now my supervisor and the idea that I am currently doing is a Travel planner spring boot application.
