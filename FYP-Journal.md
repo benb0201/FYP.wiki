@@ -1,18 +1,20 @@
 Welcome to the fyp wiki!
 
-WEEK 1 & 2 (25/09/2023)
+## WEEK 1 & 2 (25/09/2023)
 These weeks were spent finding a project and supervisor. I applied for the first Spring boot project option that I saw, but the project had been assigned to a student already. The project idea was a Weather forecast spring boot application, containerized in docker. I took inspiration from this and proposed a project idea very similar to this to another lecturer.
 Joe Duffin is the demonstrator who is now my supervisor and the idea that I am currently doing is a Travel planner spring boot application.
 I need to meet up with the original lecturer to get permission to go ahead with my project proposal next week.
 
 
-WEEK 3 (09/10/2023)
+## WEEK 3 (09/10/2023)
 DAY 1 Monday:
 I got permission from the original lecturer. He told me that myself and the student he is supervising can bounce off each other and go to one another for information and help.
+
 
 Day 2 Wednesday:
 I have finally started my project and I am using an old [Spring Boot Tutorial](https://www.youtube.com/watch?v=9SGDpanrc8U&t=3325s) on YouTube to get re-accustomed to the framework.
 I have created a User model (object) and a Controller and Service class for it.
+
 
 Day 3 Thursday:
 Today I finished the Spring Boot course that I had started yesterday and used it to kick-start my SpringBoot application. I have decided to call it TravelPal.
@@ -22,5 +24,6 @@ Today I finished the Spring Boot course that I had started yesterday and used it
 * I learned about the handiness of Spring Data JPA and how to implement it in a repository interface.
 ChatGpt helped me understand a lot of concepts that I didn't initially grasp from the tutorial, like the Optional container object.
 It also helped me with figuring out some silly errors that would've otherwise taken me a lot longer to solve. Like the fact that the name "user"(Name of my initial model class and database) would cause me a lot of problems in the future, as "user" is a reserved keyword in Postgres. This led to me changing the database and model names to "client".
+
 
 Day 4
