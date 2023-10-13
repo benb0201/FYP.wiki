@@ -1,1 +1,1 @@
-## Overview of the project, its goals, and the problem it aims to solve.
+Welcome to the TravelPal wiki
