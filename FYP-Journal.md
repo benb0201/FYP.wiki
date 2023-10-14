@@ -24,4 +24,13 @@ ChatGpt helped me understand a lot of concepts that I didn't initially grasp fro
 It also helped me with figuring out some silly errors that would've otherwise taken me a lot longer to solve. Like the fact that the name "user"(Name of my initial model class and database) would cause me a lot of problems in the future, as "user" is a reserved keyword in Postgres. This led to me changing the database and model names to "client".
 
 
-Day 4
+Day 4 Friday:
+Today with help from ChatGpt, I figured out the next steps that I should take towards the success of this project. Documentation was where I was going to put my mind to today. I created multiple wiki pages for different aspects of my project. 
+* I first created an introduction page, to give an overview and to state the goals of the project.
+* I created a requirements page to list the functional and non-functional requirements of the project.
+* Created a project roadmap and progress tracking page to keep things organized and help me stay motivated.
+* A helpful info page was created to jot down aspects of the project that need more research.
+I feel like the strides taken today will have a huge impact on this project.
+
+
+Day 5 Saturday:
