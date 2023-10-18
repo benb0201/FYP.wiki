@@ -34,3 +34,20 @@ I feel like the strides taken today will have a huge impact on this project.
 
 
 Day 5 Saturday:
+Spent a good chunk of today making unit tests for the methods in my ClientService and ClientRepository classes. I used this very helpful [amigoscode testing tutorial](https://youtu.be/Geq60OVyBPg?si=Zj1HULBjM5Bn7oNN) to get kickstarted.
+
+
+## WEEK 3 (09/10/2023)
+Day 6 Monday:
+Looked into more entities that I could add to my database. I created a class diagram consisting of the following entities:
+* Client
+* Itinerary
+* Destination
+* Review
+* Transportation
+* Activity
+
+
+Day 7 Tuesday:
+Today I tried adding the entities, Itinerary and Destination to my spring application.
+I encountered a roadblock when adding as I thought that in order to add them I had to 
