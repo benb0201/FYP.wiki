@@ -49,5 +49,6 @@ Looked into more entities that I could add to my database. I created a class dia
 
 
 Day 7 Tuesday:
-Today I tried adding the entities, Itinerary and Destination to my spring application.
-I encountered a roadblock when adding as I thought that in order to add them I had to 
+Today I tried adding the entities, Itinerary and Destination to my spring boot application.
+I encountered a roadblock when adding as I thought that in order to add them I had to create corresponding databases for them. I used this helpful [tutorial for adding multiple databases to a spring boot application](https://youtu.be/mIFIb_JE47U?si=QaKRF9PvHpMGXNk1) to help me with this process.
+After multiple failed attempts, I realised that it would make more sense to just add the three entities to the one database. So I created a postgres database called travelpal
