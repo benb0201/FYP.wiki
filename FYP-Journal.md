@@ -46,18 +46,25 @@ Looked into more entities that I could add to my database. I created a class dia
 * Review
 * Transportation
 * Activity
+![image](https://github.com/benb0201/fyp/assets/111536131/1136b161-dee2-43ae-b452-d7a49e16af02)
+
 I met up with my supervisor Joe Duffin today to discuss my progress and ask a couple of questions. I asked about scheduling meetings, and he said he was planning on doing individual meetings with each of his students and a group meeting where we could bounce off each other. The individual meetings will take place every Thursday starting this week.
 I asked if I could add him to my GitHub repository, and he suggested that I transfer my GitHub repo to GitLab, as the university has all accounts linked to Gitlab, so it would make adding him to it easier. But he told me he'd look into it.
 
 
 Day 7 Tuesday:
-Today I tried adding the entities, Itinerary and Destination to my spring boot application.
+Today I tried adding the entities, Itinerary, and Destination to my spring boot application.
 I encountered a roadblock when adding as I thought that in order to add them I had to create corresponding databases for them. I used this helpful [tutorial for adding multiple databases to a spring boot application](https://youtu.be/mIFIb_JE47U?si=QaKRF9PvHpMGXNk1) to help me with this process.
-After multiple failed attempts, I realised that it would make more sense to just add the three entities to the one database. So I created a postgres database called travelpal and changed the entity attributes to be linked to each other (in the form of many/one to many/one relationship annotations). After this the code was running smoothly.
+After multiple failed attempts, I realized that it would make more sense to just add the three entities to the one database. So I created a postgres database called travelpal and changed the entity attributes to be linked to each other (in the form of many/one to many/one relationship annotations). After this, the code was running smoothly.
 
 Day 8 Wednesday:
 Today I added a Service and Controller class for both Itinerary and Destination.
+I created a collection in Insomnia to test my TravelPal API, generating client requests for both the Client and Destination entities.
+![image](https://github.com/benb0201/fyp/assets/111536131/1e18c8ae-d0db-49ad-a2a6-f56d161c7155)
 
 Day 9 Thursday:
 I had my meeting with Joe Duffin today to discuss my FYP further. He suggested that I start looking into doing a wireframe, user stories, and getting started with my Thesis.
-I 
+I created the entities for Activity, Review, and Transport, along with a Service and Controller class for Activity.
+
+Day 10 Friday:
+I have added a Service and Controller class for both Review and Transport.
