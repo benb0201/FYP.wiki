@@ -37,7 +37,7 @@ Day 5 Saturday:
 Spent a good chunk of today making unit tests for the methods in my ClientService and ClientRepository classes. I used this very helpful [amigoscode testing tutorial](https://youtu.be/Geq60OVyBPg?si=Zj1HULBjM5Bn7oNN) to get kickstarted.
 
 
-## WEEK 3 (09/10/2023)
+## WEEK 4 (09/10/2023)
 Day 6 Monday:
 Looked into more entities that I could add to my database. I created a class diagram consisting of the following entities:
 * Client
@@ -68,3 +68,12 @@ I created the entities for Activity, Review, and Transport, along with a Service
 
 Day 10 Friday:
 I have added a Service and Controller class for both Review and Transport.
+
+Day 11:
+Today I started working on a wireframe design for my project using the website [https://library.relume.io/app/project/356236](Relume) as a resource.
+It was upon doing this that I realized that a Travel Planner app may be a bit too complex, and I wouldn't have enough time considering I'm not exactly proficient enough at Spring Boot and I'm a beginner at react framework. Because of this, I decided to switch it to just an itinerary planner application. 
+
+
+## WEEK 5 (24/10/2023)
+Day 1:
+Today I started working on my react front-end and linking it to my back-end using this [helpful video](https://youtu.be/EHDlebVv6zw?si=U8ZiVNVNqPP3PxDu). I've managed to get somewhat of a decent front-end page for itinerary creation so far but can't quite get it to connect to my back-end endpoints.
