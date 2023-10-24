@@ -70,7 +70,7 @@ Day 10 Friday:
 I have added a Service and Controller class for both Review and Transport.
 
 Day 11:
-Today I started working on a wireframe design for my project using the website [https://library.relume.io/app/project/356236](Relume) as a resource.
+Today I started working on a wireframe design for my project using the website [Relume](https://library.relume.io/app/project/356236) as a resource.
 It was upon doing this that I realized that a Travel Planner app may be a bit too complex, and I wouldn't have enough time considering I'm not exactly proficient enough at Spring Boot and I'm a beginner at react framework. Because of this, I decided to switch it to just an itinerary planner application. 
 
 
