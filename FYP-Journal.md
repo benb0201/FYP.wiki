@@ -61,6 +61,7 @@ Day 8 Wednesday:
 Today I added a Service and Controller class for both Itinerary and Destination.
 I created a collection in Insomnia to test my TravelPal API, generating client requests for both the Client and Destination entities.
 ![image](https://github.com/benb0201/fyp/assets/111536131/1e18c8ae-d0db-49ad-a2a6-f56d161c7155)
+I created a class called DestinationList that stores a list of all the destinations and has a method called getDestinations(). This makes handling classes with relationships to it much easier.
 
 Day 9 Thursday:
 I had my meeting with Joe Duffin today to discuss my FYP further. He suggested that I start looking into doing a wireframe, user stories, and getting started with my Thesis.
