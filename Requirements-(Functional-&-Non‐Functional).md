@@ -1,7 +1,5 @@
 ## Functional Requirments:
 
-Functional Requirements:
-
 ### 1. User Registration and Authentication:
 * Users can create accounts with unique usernames and passwords.
 * Users can log in using their registered credentials.
