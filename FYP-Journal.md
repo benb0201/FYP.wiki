@@ -80,7 +80,12 @@ Day 1:
 Today I started working on my react front-end and linking it to my back-end using this [helpful video](https://youtu.be/EHDlebVv6zw?si=U8ZiVNVNqPP3PxDu). I've managed to get somewhat of a decent front-end page for itinerary creation so far but can't quite get it to connect to my back-end endpoints.
 
 
-## WEEK 6 (31/10/2023)
-* Upon doing the react front-end landing page, I realized that I wasn't understanding what was going on with the code. This has inspired me to start building my knowledge and understanding from the roots (HTML, CSS, and JS). I started doing a web development course on the website [Sololearn](https://www.sololearn.com/learn/courses/web-development) to learn HTML and CSS.
+## WEEK 6 (30/10/2023)
+* Upon doing the react front-end landing page, I realized that I wasn't understanding what was going on with the code. This has inspired me to start building my knowledge and understanding from the roots (HTML, CSS, and JS). I started doing a web development course on the website [Sololearn](https://www.sololearn.com/learn/courses/web-development) to learn HTML and CSS. Sololearn also has a mobile app that I have been using to progress in places like the bus.
 ![image](https://github.com/benb0201/fyp/assets/111536131/4128805a-c39b-43c7-86a8-082a7dc0479c)
 
+* I've completed the HTML segment of the course and I've decided to start learning JS with an interactive JS course on [Scrimba](https://scrimba.com/learn/learnjavascript), while simultaneously learning CSS with [Sololearn](https://www.sololearn.com/learn/courses/web-development)
+![image](https://github.com/benb0201/fyp/assets/111536131/41edcbcf-dca9-4344-9fed-3245924724f3)
+
+
+## WEEK 7 & 8 (06/10/2023)
