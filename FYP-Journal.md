@@ -78,3 +78,9 @@ It was upon doing this that I realized that a Travel Planner app may be a bit to
 ## WEEK 5 (24/10/2023)
 Day 1:
 Today I started working on my react front-end and linking it to my back-end using this [helpful video](https://youtu.be/EHDlebVv6zw?si=U8ZiVNVNqPP3PxDu). I've managed to get somewhat of a decent front-end page for itinerary creation so far but can't quite get it to connect to my back-end endpoints.
+
+
+## WEEK 6 (31/10/2023)
+* Upon doing the react front-end landing page, I realized that I wasn't understanding what was going on with the code. This has inspired me to start building my knowledge and understanding from the roots (HTML, CSS, and JS). I started doing a web development course on the website [Sololearn](https://www.sololearn.com/learn/courses/web-development) to learn HTML and CSS.
+![image](https://github.com/benb0201/fyp/assets/111536131/4128805a-c39b-43c7-86a8-082a7dc0479c)
+
