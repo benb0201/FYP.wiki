@@ -89,3 +89,38 @@ Today I started working on my react front-end and linking it to my back-end usin
 
 
 ## WEEK 7 & 8 (06/10/2023)
+* I have completed the Javascript course on Scrimba:
+![image](https://github.com/benb0201/fyp/assets/111536131/eb3b50ee-4070-4746-9ce4-0452d85ee81f)
+I now have enough information and Javascript knowledge to start learning the React library, which I plan to use to create the front end of my project.
+
+* Had a meeting with my supervisor, where he advised that I start working on my wireframe, and user stories, and get started on my Thesis. This is so that I don't waste too much time learning new material and end up getting lost on my project. He recommended that I do both in tandem.
+
+* I've completed a wireframe for my hero page post and pre-login.
+Pre-login:
+![image](https://github.com/benb0201/fyp/assets/111536131/038a26a6-73a8-4821-992c-9407cfd3443b)
+
+Post-login:
+![image](https://github.com/benb0201/fyp/assets/111536131/957c6b43-f62d-4b50-bdba-445ed6228a2e)
+
+* I have made a small start to my Thesis, by getting the template and filling in my information.
+
+* I have completed the Sololearn CSS course:
+![image](https://github.com/benb0201/fyp/assets/111536131/3a1ee670-5d62-4432-9aaf-b2ea4ad38f23)
+
+* A friend of mine let me borrow their React course on Udemy, which is a highly credible source for learning programming languages and libraries.
+I am using it to do the React summary and core feature course, which is recommended for people who are shorter on time and just want to know the essentials, to get started with React:
+![image](https://github.com/benb0201/fyp/assets/111536131/57c0d8d2-74ef-4d22-a65f-63ea33e52c6e)
+
+
+## WEEK 9 (20/10/2023)
+* I have completed 16 out of 37 of the course videos and am now taking my supervisor's advice, and starting my frontend (as I have enough knowledge to start). I will start with developing my landing page, as this is the page that I have developed a wireframe for.
+
+* I am using this hour-long React [YouTube Tutorial](https://youtu.be/0Zlmpbh1s6o?si=6E7t48Z5HC28KIN2), to develop a simple, yet modern-looking landing page. I expect to increase my knowledge while also personalizing the page to my liking.
+
+* So far, I have developed a landing page that is simple, and also has good responsiveness, as it can shrink to mobile size and still look good.
+Small laptop size:
+![image](https://github.com/benb0201/fyp/assets/111536131/5a17e5e6-9750-4eb1-acfe-130d739bec75)
+
+Phone size:
+![image](https://github.com/benb0201/fyp/assets/111536131/62a9fabc-acb6-4d79-bfa2-0f3be6c81e2a)
+
