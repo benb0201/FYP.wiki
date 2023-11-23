@@ -112,7 +112,7 @@ I am using it to do the React summary and core feature course, which is recommen
 ![image](https://github.com/benb0201/fyp/assets/111536131/57c0d8d2-74ef-4d22-a65f-63ea33e52c6e)
 
 
-## WEEK 9 (20/10/2023)
+## WEEK 9 & 10 (20/10/2023)
 * I have completed 16 out of 37 of the course videos and am now taking my supervisor's advice, and starting my frontend (as I have enough knowledge to start). I will start with developing my landing page, as this is the page that I have developed a wireframe for.
 
 * I am using this hour-long React [YouTube Tutorial](https://youtu.be/0Zlmpbh1s6o?si=6E7t48Z5HC28KIN2), to develop a simple, yet modern-looking landing page. I expect to increase my knowledge while also personalizing the page to my liking.
@@ -123,4 +123,17 @@ Small laptop size:
 
 Phone size:
 ![image](https://github.com/benb0201/fyp/assets/111536131/62a9fabc-acb6-4d79-bfa2-0f3be6c81e2a)
+
+## WEEK 11 & 12 (03/11/2023)
+* Meeting with Misha.
+
+* I have developed a Login/SignUp page(s) using this simple but very helpful [YouTube tutorial](https://www.youtube.com/watch?v=8QgQKRcAUvM)
+![image](https://github.com/benb0201/fyp/assets/111536131/39bcd209-8004-4b95-9b26-9c8024f3f222)
+
+* After this, I connected the Login/SignUp page(s) to the Landing page, using React Router.
+code snippet:
+![image](https://github.com/benb0201/fyp/assets/111536131/b027833d-a8ad-46cd-985a-57ed043561ea)
+
+What this does, is that it doesn't send a request to the server to switch web pages on a website, it instead uses the React application to change the page, making it more seamless.
+I learned about React Router through this helpful [YouTube playlist](https://www.youtube.com/watch?v=OMQ2QARHPo0&list=PL4cUxeGkcC9iVKmtNuCeIswnQ97in2GGf).
 
