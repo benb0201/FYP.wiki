@@ -118,10 +118,12 @@ I am using it to do the React summary and core feature course, which is recommen
 * I am using this hour-long React [YouTube Tutorial](https://youtu.be/0Zlmpbh1s6o?si=6E7t48Z5HC28KIN2), to develop a simple, yet modern-looking landing page. I expect to increase my knowledge while also personalizing the page to my liking.
 
 * So far, I have developed a landing page that is simple, and also has good responsiveness, as it can shrink to mobile size and still look good.
+
 Small laptop size:
 ![image](https://github.com/benb0201/fyp/assets/111536131/5a17e5e6-9750-4eb1-acfe-130d739bec75)
 
 Phone size:
+
 ![image](https://github.com/benb0201/fyp/assets/111536131/62a9fabc-acb6-4d79-bfa2-0f3be6c81e2a)
 
 ## WEEK 11 & 12 (03/11/2023)
