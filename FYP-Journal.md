@@ -139,3 +139,7 @@ code snippet:
 What this does, is that it doesn't send a request to the server to switch web pages on a website, it instead uses the React application to change the page, making it more seamless.
 I learned about React Router through this helpful [YouTube playlist](https://www.youtube.com/watch?v=OMQ2QARHPo0&list=PL4cUxeGkcC9iVKmtNuCeIswnQ97in2GGf).
 
+## WEEK 13 & 14 (28/01/2024)
+I have started creating a dashboard, where I will have a section for the user to view their itineraries.
+I'm currently using samples of what the itinerary would look like, but I now have to create functionality to store actual itineraries from my database there. I also need to figure out how I will allow the user to create a new itinerary.
+![image](https://github.com/benb0201/fyp/assets/111536131/63dac6d9-4021-4d62-9cbe-0260e940f076)
