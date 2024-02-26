@@ -143,3 +143,5 @@ I learned about React Router through this helpful [YouTube playlist](https://www
 I have started creating a dashboard, where I will have a section for the user to view their itineraries.
 I'm currently using samples of what the itinerary would look like, but I now have to create functionality to store actual itineraries from my database there. I also need to figure out how I will allow the user to create a new itinerary.
 ![image](https://github.com/benb0201/fyp/assets/111536131/63dac6d9-4021-4d62-9cbe-0260e940f076)
+
+I broke down the dashboard code into more sub-components as it was getting confusing to debug. I also got rid of instances where I used multiple div containers inside of containers and just kept it simple.
