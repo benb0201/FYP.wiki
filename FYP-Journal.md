@@ -149,3 +149,6 @@ I broke down the dashboard code into more sub-components as it was getting confu
 ## WEEK 15 (26/02/2024)
 I worked on external documentation for my final year project. I updated my Thesis, making it a page long, after completing most of the introduction segment up until the last two parts of it.
 I have scheduled another meeting with Misha.
+
+I have continued work on my udemy react course, and in it I have learned more ways to interact with a modal dialog and how to use it to create new Itinerary.jsx elements from user input. This is what I have on from the tutorial:
+![image](https://github.com/benb0201/fyp/assets/111536131/d6a1b1b1-1c5c-4797-bd2d-6199dfbce927)
