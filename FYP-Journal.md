@@ -145,3 +145,7 @@ I'm currently using samples of what the itinerary would look like, but I now hav
 ![image](https://github.com/benb0201/fyp/assets/111536131/63dac6d9-4021-4d62-9cbe-0260e940f076)
 
 I broke down the dashboard code into more sub-components as it was getting confusing to debug. I also got rid of instances where I used multiple div containers inside of containers and just kept it simple.
+
+## WEEK 15 (26/02/2024)
+I worked on external documentation for my final year project. I updated my Thesis, making it a page long, after completing most of the introduction segment up until the last two parts of it.
+I have scheduled another meeting with Misha.
