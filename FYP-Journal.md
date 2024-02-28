@@ -152,3 +152,7 @@ I have scheduled another meeting with Misha.
 
 I have continued work on my udemy react course, and in it I have learned more ways to interact with a modal dialog and how to use it to create new Itinerary.jsx elements from user input. This is what I have on from the tutorial:
 ![image](https://github.com/benb0201/fyp/assets/111536131/d6a1b1b1-1c5c-4797-bd2d-6199dfbce927)
+
+I have completed Itinerary generation functionality related to the modal dialog:
+![image](https://github.com/benb0201/fyp/assets/111536131/07c1a7dc-cc63-405e-a34c-dc295296bb84)
+I learned more about useState, conditionals, rendering in new values (itineraries) a long with existing ones, also gained a better understanding of props.
