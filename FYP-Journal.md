@@ -156,3 +156,5 @@ I have continued work on my udemy react course, and in it I have learned more wa
 I have completed Itinerary generation functionality related to the modal dialog:
 ![image](https://github.com/benb0201/fyp/assets/111536131/07c1a7dc-cc63-405e-a34c-dc295296bb84)
 I learned more about useState, conditionals, rendering in new values (itineraries) a long with existing ones, also gained a better understanding of props.
+
+I had a meeting with Misha on Wednesday the 28th, to discuss his progress with dockerizing my project and getting it on the maynooth university servers. He has currently got my front-end being hosted on the servers, but he needs to add a bit of configuration to get it on an environment, so that it can update changes based on commits I send to the mu gitlab repo. He is still trying to figure out how to host my back-end as well. I also sent him some of my api requests through a wiki page that I created on the wiki.
