@@ -158,3 +158,14 @@ I have completed Itinerary generation functionality related to the modal dialog:
 I learned more about useState, conditionals, rendering in new values (itineraries) a long with existing ones, also gained a better understanding of props.
 
 I had a meeting with Misha on Wednesday the 28th, to discuss his progress with dockerizing my project and getting it on the maynooth university servers. He has currently got my front-end being hosted on the servers, but he needs to add a bit of configuration to get it on an environment, so that it can update changes based on commits I send to the mu gitlab repo. He is still trying to figure out how to host my back-end as well. I also sent him some of my api requests through a wiki page that I created on the wiki.
+
+I created an ItineraryService.jsx file to be used as a client to store crud operations to the itinerary entity from my api (used the external library axios to make requests):
+![image](https://github.com/benb0201/fyp/assets/111536131/db99b9e3-8976-4ee2-994d-b2d52de39231)
+
+## WEEK 16 (03/03/2024)
+I also changed the way my react application stores itinerary data, by giving the user more modals to click through and give more information.
+Now my frontend not only saves inputted itinerary data to my database, but also retrieves all the data in my dashboard whenever I refresh the page:
+![image](https://github.com/benb0201/fyp/assets/111536131/6c7c7221-3a62-4ba9-9ed2-e291a22e9ef5)
+
+I added List.of(Activity) to the Itinerary model with a @OneToMany relationship. After a while of debugging my spring boot backend I am finally able to get and update itineraries with activities as an attribute:
+![image](https://github.com/benb0201/fyp/assets/111536131/e9839e66-f72f-4c38-820e-64bb1e7f43ad)
