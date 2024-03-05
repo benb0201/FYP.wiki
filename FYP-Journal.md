@@ -169,3 +169,18 @@ Now my frontend not only saves inputted itinerary data to my database, but also 
 
 I added List.of(Activity) to the Itinerary model with a @OneToMany relationship. After a while of debugging my spring boot backend I am finally able to get and update itineraries with activities as an attribute:
 ![image](https://github.com/benb0201/fyp/assets/111536131/e9839e66-f72f-4c38-820e-64bb1e7f43ad)
+
+I added logic to the Login and Register components that sends the user to the Dashboard when they Login/Register successfully. Here is a code snippet:
+const authenticateClient = async (e) => {
+    e.preventDefault();
+    try {
+      const response = await ClientService.authenticateClient(client);
+      console.log(response);
+      alert(response.data.message);
+**      if (response.data.status === true) {**
+        **navigate("/home");**
+      **}**
+    } catch (err) {
+      console.log(err);
+    }
+  };
