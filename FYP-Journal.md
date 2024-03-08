@@ -172,3 +172,15 @@ I added List.of(Activity) to the Itinerary model with a @OneToMany relationship.
 
 I added logic to the Login and Register components that sends the user to the Dashboard when they Login/Register successfully. Here is a code snippet:
 ![image](https://github.com/benb0201/fyp/assets/111536131/505a463a-2657-49b3-8667-1fd364ae0644)
+
+## WEEK 17 (08/03/2024)
+I firstly added three new fields to my Itinerary model: "accommodation", "accommodationCost", and "estimatedCost" (using logic to calculate the estimated cost).
+I created a GET request for a singular itinerary, based on id.
+![image](https://github.com/benb0201/fyp/assets/111536131/cdb61d90-824b-4197-86e7-b2fc293d1c0b)
+
+
+I integrated the three fields into a new modal dialog for viewing all my itinerary details in my React.js application, also updated the NewItinerary form to include the fields.
+![image](https://github.com/benb0201/fyp/assets/111536131/6c2a98a4-5793-4fd7-ab68-bb6ddadb7716)
+
+Made adjustments to the ui:
+![image](https://github.com/benb0201/fyp/assets/111536131/e9629f69-2f0c-447f-89ad-670751ee86c8)
