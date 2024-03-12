@@ -184,3 +184,8 @@ I integrated the three fields into a new modal dialog for viewing all my itinera
 
 Made adjustments to the ui:
 ![image](https://github.com/benb0201/fyp/assets/111536131/e9629f69-2f0c-447f-89ad-670751ee86c8)
+
+Today I incorporated functionality for users to delete and edit an itinerary from their itinerary list. This completes all Itinerary related CRUD operations:
+![image](https://github.com/benb0201/fyp/assets/111536131/a68c97e9-a138-4711-8e0d-a26a3ac40808)
+
+I have also started creation of a profile and settings page.
