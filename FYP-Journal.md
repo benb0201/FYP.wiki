@@ -189,3 +189,6 @@ Today I incorporated functionality for users to delete and edit an itinerary fro
 ![image](https://github.com/benb0201/fyp/assets/111536131/a68c97e9-a138-4711-8e0d-a26a3ac40808)
 
 I have also started creation of a profile and settings page.
+
+I had a meeting with Misha regarding getting my backend(springboot application) hosted on the servers, and by the end of the meeting, we got it working but needed to alter my code for the correct url. In order for it to be hosted I need to make the url more dynamic by using environmental variables.
+After the meeting, I put in a lot of work in getting my cross origin url connected to an environmental variable. This is pivotal in the steps that are required for me to get my website hosted on the Maynooth servers.
