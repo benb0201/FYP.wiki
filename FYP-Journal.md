@@ -192,3 +192,12 @@ I have also started creation of a profile and settings page.
 
 I had a meeting with Misha regarding getting my backend(springboot application) hosted on the servers, and by the end of the meeting, we got it working but needed to alter my code for the correct url. In order for it to be hosted I need to make the url more dynamic by using environmental variables.
 After the meeting, I put in a lot of work in getting my cross origin url connected to an environmental variable. This is pivotal in the steps that are required for me to get my website hosted on the Maynooth servers.
+
+## WEEK 18 (20/03/2024)
+I have more or less completed the initial development of version 1 of my project (future development will be made after).
+I have added my about section and settings section -
+About:
+![image](https://github.com/benb0201/fyp/assets/111536131/198dad90-57c2-49ff-bddd-4c9d5e5145c7)
+Settings:
+![image](https://github.com/benb0201/fyp/assets/111536131/b01f67c0-3600-447e-9490-7fee53ed20d1)
+I also have fixed the various errors surrounding Routes and users being able to bypass the Login/Registration process and go straight to the dashboard. These issues have been addressed by creating a component called AuthContext that utilizes create and useContext react, and custom Protected Routes that use AuthContext to determine whether a user can go to the dashboard or should be redirected to the login page. This also fixed a bunch of navbar bugs that I was getting, with the Navbar being confused whether it should render pre or post login url's.
