@@ -201,3 +201,5 @@ About:
 Settings:
 ![image](https://github.com/benb0201/fyp/assets/111536131/b01f67c0-3600-447e-9490-7fee53ed20d1)
 I also have fixed the various errors surrounding Routes and users being able to bypass the Login/Registration process and go straight to the dashboard. These issues have been addressed by creating a component called AuthContext that utilizes create and useContext react, and custom Protected Routes that use AuthContext to determine whether a user can go to the dashboard or should be redirected to the login page. This also fixed a bunch of navbar bugs that I was getting, with the Navbar being confused whether it should render pre or post login url's.
+
+Today I added refinements to make the website more mobile responsive.
