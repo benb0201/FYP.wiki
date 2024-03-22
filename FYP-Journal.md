@@ -203,3 +203,11 @@ Settings:
 I also have fixed the various errors surrounding Routes and users being able to bypass the Login/Registration process and go straight to the dashboard. These issues have been addressed by creating a component called AuthContext that utilizes create and useContext react, and custom Protected Routes that use AuthContext to determine whether a user can go to the dashboard or should be redirected to the login page. This also fixed a bunch of navbar bugs that I was getting, with the Navbar being confused whether it should render pre or post login url's.
 
 Today I added refinements to make the website more mobile responsive.
+
+## Final Week (21/03/2024)
+I've now fully patched up my TravelPal application to show users a dashboard unique to that user, and to only display itineraries linked to that user. It also allows users to generate a sample itinerary for them to view and take inspiration from.
+![image](https://github.com/benb0201/fyp/assets/111536131/3c267659-390f-43dd-a325-eb72fc79c634)
+
+I've also used a code documentation generator called Doxygen to help me generate code documentation for my backend in the form of a html file that I have now hosted on my github account.
+
+I integrated a link to my code documentation and link to my travelpal survey on the webpage.
